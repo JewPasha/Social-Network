@@ -1,0 +1,19 @@
+DROP TABLE IF EXISTS chat_message;
+DROP TABLE IF EXISTS chat_status;
+DROP TABLE IF EXISTS session;
+DROP TABLE IF EXISTS user;
+DROP TABLE IF EXISTS followers;
+DROP TABLE IF EXISTS selected;
+DROP TABLE IF EXISTS groups;
+DROP TABLE IF EXISTS group_members;
+DROP TABLE IF EXISTS events;
+DROP TABLE IF EXISTS post;
+DROP TABLE IF EXISTS private_message;
+DROP TABLE IF EXISTS group_message;
+DROP TABLE IF EXISTS notifications;
+DROP TABLE IF EXISTS private_chat_status;
+DROP TABLE IF EXISTS group_chat_status;
+DROP TABLE IF EXISTS event_status;
+
+
+
